@@ -108,6 +108,10 @@ The bundled result distribution is:
   (LDU snapshot from 2024, keyed by `ZIP`).
 - `docs/*.png` — maps generated from the original outputs.
 
+Related datasets (Canada-wide postal-code points, FSA boundaries, Toronto
+wards/neighbourhoods, census helpers, and more) are archived in
+[`platonic-solid/canadian-postal-geodata`](https://github.com/platonic-solid/canadian-postal-geodata).
+
 The postal polygons are a 2024 snapshot and may not reflect current postal
 boundaries. The same `torontoLDUs.geojson` was published in the author's
 [`leaflets`](https://github.com/platonic-solid/leaflets) repo; verify the data's
