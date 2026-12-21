@@ -1,5 +1,7 @@
 # postal-polygon-check
 
+> **New here?** Read the [plain-English explainer](EXPLAINER.md) — the big picture, diagrams and screenshots — or the [agent notes](AGENTS.md).
+
 Given a GeoJSON of postal-code polygons and a GeoJSON of larger district
 boundaries, classify how each postal code overlaps each district and export
 matching maps.
